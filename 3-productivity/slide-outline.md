@@ -1,50 +1,51 @@
-# Presentation Outline – Survey Response Theme Analyzer
+# Slide Outline: Survey Response Theme Analyzer
 
-## Slide 1: Project Introduction
-- Project name: Survey Response Theme Analyzer
-- Generative AI-based survey analysis system.
-- Converts open-ended feedback into meaningful themes.
+## Slide 1 – Project Title
+- Survey Response Theme Analyzer
+- Assignment ID: AI-37
+- Generative AI mini-project
 
-## Slide 2: Problem Statement
-- Manually analyzing survey responses takes time.
-- Identifying repeated opinions is difficult.
-- Understanding large amounts of feedback requires effort.
+## Slide 2 – Problem
+- Open-ended survey answers are time-consuming to review manually.
+- Repeated ideas can be difficult to identify across many responses.
+- Survey owners need a structured view of feedback.
 
-## Slide 3: Project Objective
-- Automate survey response analysis.
-- Identify common themes.
-- Generate theme counts and representative quotes.
-- Provide useful insights from feedback.
+## Slide 3 – Objective
+- Identify 5–8 themes from survey answers.
+- Assign every answer to exactly one approved theme or `Other`.
+- Produce theme counts and representative quotes.
 
-## Slide 4: Technologies Used
-- Python – Programming language.
-- Streamlit – User interface.
-- Groq API – Generative AI integration.
-- Pandas – Data processing and calculations.
+## Slide 4 – Dataset
+- File: `survey_responses.csv`
+- Minimum: 150 rows
+- Columns: `response_id`, `respondent_group`, `question`, `answer`, `satisfaction`
 
-## Slide 5: System Workflow
-1. Upload survey CSV file.
-2. Validate and preview the dataset.
-3. Process survey answers.
-4. Generate themes using the Groq API.
-5. Assign each response to one theme.
-6. Display charts and reports.
+## Slide 5 – Technology Stack
+- Python
+- Streamlit
+- Groq API
+- Pandas
 
-## Slide 6: Expected Output
-- Identified survey themes.
-- Theme frequency chart.
-- Theme-tagged responses.
-- Representative quotes.
+## Slide 6 – Workflow
+1. Upload and preview CSV.
+2. Validate required columns.
+3. Calculate group satisfaction averages with Pandas.
+4. Propose themes using a sample of answers.
+5. Assign answers in batches and validate JSON.
+6. Generate report and visualizations.
+
+## Slide 7 – Outputs
+- Theme report with one quote per theme.
+- Theme frequency chart by respondent group.
+- Theme-tagged response table.
 - Downloadable report.
 
-## Slide 7: Conclusion
-- Reduces manual survey analysis effort.
-- Organizes unstructured feedback.
-- Helps identify common opinions and concerns.
-- Provides faster access to survey insights.
+## Slide 8 – Testing and Responsible AI
+- Test at least 10 inputs and record pass/fail.
+- Include a one-word answer and an answer that could fit two themes.
+- Manually check 20 assignments and report agreement.
+- Make one prompt change and retest.
+- Remove identifying details and do not upload confidential data.
 
-## What I Verified
-- Checked the slide sequence for logical flow.
-- Verified the technologies against the assignment.
-- Checked that the workflow covers the required features.
-- Confirmed that expected outputs are described without claiming untested results.
+## What I verified
+I checked the outline against the AI-37 assignment brief. Update the slides to reflect the features you have actually implemented and tested; label planned features as planned rather than completed.

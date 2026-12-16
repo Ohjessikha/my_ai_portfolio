@@ -1,24 +1,35 @@
+# Corrected example: count only valid theme assignments
+# In the full project, allowed themes should come from the approved AI theme list.
 
-# Corrected Code
-# Student Marks Calculator
+def count_valid_theme_assignments(assignments, approved_themes):
+    valid_count = 0
+    seen_response_ids = set()
 
-def calculate_result(marks):
-    if not marks:
-        print("No marks provided")
-        return
+    for item in assignments:
+        response_id = item.get("response_id")
+        theme = item.get("theme")
 
-    total = sum(marks)
-    average = total / len(marks)
+        # Ignore missing IDs, duplicate IDs and missing/unknown themes.
+        if not response_id or response_id in seen_response_ids:
+            continue
+        if theme not in approved_themes and theme != "Other":
+            continue
 
-    if average >= 40:
-        result = "Pass"
-    else:
-        result = "Fail"
+        seen_response_ids.add(response_id)
+        valid_count += 1
 
-    print("Total Marks:", total)
-    print("Average Marks:", average)
-    print("Result:", result)
+    return valid_count
 
 
-marks = [50, 40, 30, 40, 40]
-calculate_result(marks)
+sample_assignments = [
+    {"response_id": "R001", "theme": "Teaching Quality"},
+    {"response_id": "R002", "theme": "Facilities"},
+    {"response_id": "R003", "theme": None},
+]
+
+approved_themes = {"Teaching Quality", "Facilities", "Course Content"}
+
+print(
+    "Valid assigned responses:",
+    count_valid_theme_assignments(sample_assignments, approved_themes)
+)

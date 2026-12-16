@@ -1,18 +1,22 @@
-Dear Sir/Madam,
+# AI-Drafted Email: Mini-Project Progress
 
-I hope you are doing well.
+**Subject:** Update on AI-37 Survey Response Theme Analyzer
 
-I am writing to share my Individual AI Portfolio as part of the Generative AI module.
+Dear Sir,
 
-The portfolio includes my prompt templates, AI-assisted coding examples, productivity samples, individual AI mini-project and personal reflection.
+I am working on my individual Generative AI mini-project, titled **Survey Response Theme Analyzer (AI-37)**.
 
-I have organized the files into the required folder structure in my GitHub repository.
+The project is designed to analyze open-ended survey responses, identify recurring themes, calculate theme counts and generate a report with representative quotes. The planned technology stack includes Python, Streamlit, the Groq API and Pandas.
 
-Please find my GitHub portfolio link below:
+I am organizing the project files and documenting the prompts, coding work, testing and responsible AI checks as required.
 
-GitHub Repository: [Paste your GitHub repository URL]
-
-Thank you for your guidance and support.
+Thank you for your guidance.
 
 Regards,  
 [Your Name]
+
+## What I verified
+- Checked the project title and technology stack against the AI-37 assignment.
+- Checked spelling, grammar and professional tone.
+- Kept the wording as a progress update; edit it if your actual project status is different.
+- Replace `[Your Name]` before sending.
