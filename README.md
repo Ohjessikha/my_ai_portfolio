@@ -5,8 +5,6 @@
 - **Course:** Generative AI
 - **GitHub username:** Ohjessikkha
 
-> Please verify the spelling of your name, course/batch details and GitHub username before submission.
-
 ## About This Portfolio
 This repository documents my individual learning and practical work with Generative AI. It includes prompt templates, AI-assisted coding, productivity samples, my individual mini-project and a learning reflection.
 
